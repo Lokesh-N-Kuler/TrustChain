@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Lender — TrustChain</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+  <div id="nav-root"></div>
+
+  <main class="container fade-in">
+    <div class="between" style="margin-bottom:18px;">
+      <div>
+        <h1>Lender Panel</h1>
+        <p>Look up a student by Certificate ID and send a loan offer.</p>
+      </div>
+      <div class="row">
+        <a class="btn ghost" href="borrowers.html">Browse Borrowers</a>
+        <a class="btn" href="lender-register.html">List as Lender</a>
+      </div>
+    </div>
+
+    <section class="card">
+      <form id="lookup-form" class="row">
+        <div style="flex:1;min-width:220px;">
+          <label>Certificate ID</label>
+          <input id="cert" placeholder="CERT_XXXX" style="font-family:monospace;" required/>
+        </div>
+        <div style="align-self:end;"><button class="btn">Look up</button></div>
+      </form>
+    </section>
+
+    <div id="result" style="margin-top:20px;"></div>
+  </main>
+
+  <script src="js/storage.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/lender.js"></script>
+</body>
+</html>

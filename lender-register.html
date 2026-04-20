@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>List as Lender — TrustChain</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+  <div id="nav-root"></div>
+
+  <main class="container fade-in">
+    <h1>List as Lender</h1>
+    <p>Add your institution to the public directory so students can discover you.</p>
+
+    <div class="grid-2" style="margin-top:18px;">
+      <section class="card">
+        <h2>Lender Profile</h2>
+        <form id="lender-form">
+          <div class="field"><label>Institution Name</label><input id="l-name" required/></div>
+          <div class="field"><label>Contact (email / phone)</label><input id="l-contact"/></div>
+          <div class="field-row">
+            <div><label>Min TrustScore</label><input id="l-min" type="number" min="0" max="100" value="60" required/></div>
+            <div><label>Interest Rate (%)</label><input id="l-rate" type="number" min="0" step="0.1" value="9" required/></div>
+          </div>
+          <div class="field"><label>Max Loan Amount (₹)</label><input id="l-max" type="number" min="0" value="100000" required/></div>
+          <div class="field"><label>Note (optional)</label><input id="l-note" placeholder="e.g. Education loans only"/></div>
+          <button class="btn">Save Listing</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Active Lenders (<span id="count">0</span>)</h2>
+        <div id="list" class="list"></div>
+      </section>
+    </div>
+  </main>
+
+  <script src="js/storage.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/lender-register.js"></script>
+</body>
+</html>

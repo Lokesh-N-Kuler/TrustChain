@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>TrustChain — Verifiable Student Credit Trust</title>
+  <meta name="description" content="TrustChain turns student attendance, academics and discipline into a verifiable TrustScore lenders can trust instantly."/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+  <div id="nav-root"></div>
+
+  <main class="container fade-in">
+    <div class="grid-2">
+      <section>
+        <span class="hero-tag"><span class="dot"></span> On-chain trust for students</span>
+        <h1>Build your <span class="gradient-text">credit story</span> before you graduate.</h1>
+        <p style="font-size:1.05rem;max-width:480px;margin-top:14px;">
+          TrustChain turns attendance, academics, spending discipline and peer ratings into a
+          verifiable score lenders can trust — instantly.
+        </p>
+        <div class="role-grid">
+          <a class="role-tile" href="admin.html"><span class="icon">🎓</span>Admin</a>
+          <a class="role-tile" href="lender.html"><span class="icon">💰</span>Lender</a>
+          <a class="role-tile" href="verify.html"><span class="icon">✅</span>Verify</a>
+        </div>
+      </section>
+
+      <section class="card glow">
+        <h2>Student Login</h2>
+        <p style="margin-bottom:18px;">Access your TrustScore dashboard.</p>
+        <form id="login-form">
+          <div class="field">
+            <label for="college">College Name</label>
+            <input id="college" placeholder="e.g. IIT Bombay" required/>
+          </div>
+          <div class="field">
+            <label for="roll">Roll Number</label>
+            <input id="roll" placeholder="e.g. 21CS1042" required/>
+          </div>
+          <div id="err"></div>
+          <button class="btn" type="submit" style="width:100%">Sign in →</button>
+        </form>
+        <p style="margin-top:12px;font-size:.85rem;">
+          New here? Ask your college admin to register you on the
+          <a href="admin.html">Admin panel</a>.
+        </p>
+      </section>
+    </div>
+
+    <p class="foot">© TrustChain demo · data stored locally in your browser.</p>
+  </main>
+
+  <script src="js/storage.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>
